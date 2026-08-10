@@ -1,4 +1,4 @@
-Django==5.2.15
+Django==5.2.16
 mysqlclient==2.2.8
 django-crispy-forms==2.6
 django-simpleui==2026.1.13
